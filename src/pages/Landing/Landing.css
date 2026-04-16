@@ -1,0 +1,37 @@
+.landing {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px 24px 40px;
+  background: var(--color-bg-white);
+}
+
+.landing__content {
+  opacity: 0;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.landing__title {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 36px;
+  color: var(--color-text-dark);
+  margin-bottom: 8px;
+}
+
+.landing__subtitle {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: var(--color-text-muted);
+  margin-bottom: 28px;
+}
+
+.landing__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}

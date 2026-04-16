@@ -1,0 +1,119 @@
+.profile {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-page);
+}
+
+/* Header */
+.profile__header {
+  background: var(--color-bg-white);
+  padding: 18px 24px;
+  border-bottom: 1px solid #E8E8E8;
+  opacity: 0;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.profile__header-title {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 18px;
+  color: var(--color-text-dark);
+}
+
+/* User Info Section */
+.profile__user {
+  background: var(--color-bg-white);
+  padding: 24px 24px 20px;
+  opacity: 0;
+  animation: fadeInUp 0.4s ease 0.1s forwards;
+}
+
+.profile__user-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.profile__avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.profile__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  display: block;
+}
+
+.profile__avatar-badge {
+  position: absolute;
+  bottom: 0;
+  right: -2px;
+  width: 22px;
+  height: 22px;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-bg-white);
+}
+
+.profile__avatar-badge svg {
+  width: 11px;
+  height: 11px;
+}
+
+.profile__user-info {
+  flex: 1;
+}
+
+.profile__user-name {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--color-text-dark);
+  margin-bottom: 2px;
+}
+
+.profile__user-email {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* Bio */
+.profile__bio {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-text-dark);
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeInUp 0.4s ease 0.2s forwards;
+  padding: 0 24px;
+  background: var(--color-bg-white);
+  padding-bottom: 24px;
+}
+
+/* Divider */
+.profile__divider {
+  border: none;
+  border-top: 1.5px dashed var(--color-divider);
+  margin: 0 24px;
+  background: var(--color-bg-white);
+  opacity: 0;
+  animation: fadeIn 0.3s ease 0.3s forwards;
+}
+
+/* Empty space */
+.profile__body {
+  flex: 1;
+  background: var(--color-bg-white);
+}
