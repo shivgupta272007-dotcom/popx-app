@@ -4,7 +4,7 @@ A pixel-perfect React implementation of the PopX mobile app design from Adobe XD
 
 ## 🚀 Live Demo
 
-[View Live App →](#) *(Link will be updated after deployment)*
+[View Live App →](#) https://popx-app-vert.vercel.app/
 
 ## 📱 Screens
 
